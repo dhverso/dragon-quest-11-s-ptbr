@@ -79,6 +79,8 @@ tradução e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** ab
 Você precisa da sua **própria cópia** do **Dragon Quest XI S: Echoes of an Elusive Age — Definitive Edition** para
 **PC (Steam)**. **Este projeto não distribui o jogo.**
 
+Feita e testada na compilação **6291077** da Steam, em 23/12/2026 (o jogo não mostra número de versão na tela).
+
 ## 💾 Instalação
 
 A tradução é um arquivo `.pak` que o jogo carrega **por cima** dos arquivos originais. Nenhum arquivo do jogo é
