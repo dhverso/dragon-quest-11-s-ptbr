@@ -21,8 +21,8 @@ fim desta página).*
 
 | | |
 |---|---|
-| ![Menu inicial](imagens/fotos/01.jpg) | ![Cena com legenda](imagens/fotos/02.jpg) |
-| Menu inicial | Cena com legenda |
+| ![Tela de título](imagens/fotos/09.jpg) | ![Cena com legenda](imagens/fotos/02.jpg) |
+| Tela de título | Cena com legenda |
 | ![Diálogo com a Gemma](imagens/fotos/03.jpg) | ![Menu de campo](imagens/fotos/04.jpg) |
 | Diálogo com a Gemma | Menu de campo |
 | ![Batalha](imagens/fotos/05.jpg) | ![Modo 2D: diálogo](imagens/fotos/06.jpg) |
