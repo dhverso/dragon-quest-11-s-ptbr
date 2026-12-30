@@ -25,10 +25,8 @@ fim desta página).*
 | Tela de título | Cena com legenda |
 | ![Diálogo com a Gemma](imagens/fotos/03.jpg) | ![Menu de campo](imagens/fotos/04.jpg) |
 | Diálogo com a Gemma | Menu de campo |
-| ![Batalha](imagens/fotos/05.jpg) | ![Modo 2D: diálogo](imagens/fotos/06.jpg) |
-| Batalha | Modo 2D: diálogo |
-| ![Modo 2D: menu](imagens/fotos/07.jpg) | ![Modo 2D: batalha](imagens/fotos/08.jpg) |
-| Modo 2D: menu | Modo 2D: batalha |
+| ![Batalha](imagens/fotos/05.jpg) | ![Modo 2D: batalha](imagens/fotos/08.jpg) |
+| Batalha | Modo 2D: batalha |
 
 ## 📥 Download
 
