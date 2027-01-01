@@ -12,7 +12,7 @@ Tradução de fã do **Dragon Quest XI S: Echoes of an Elusive Age — Definitiv
 **Tradução completa para o português do Brasil** do modo 3D e do modo 2D, com menus, história, diálogos, magias,
 itens, monstros, lugares, missões, minijogos e descrições em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Square Enix (veja o aviso legal no
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Square Enix (veja o aviso legal no
 fim desta página).*
 
 > ✅ O jogo inteiro está traduzido, nos dois modos. Se achar algum problema, abra uma [issue](../../issues).
@@ -77,7 +77,7 @@ tradução e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** ab
 Você precisa da sua **própria cópia** do **Dragon Quest XI S: Echoes of an Elusive Age — Definitive Edition** para
 **PC (Steam)**. **Este projeto não distribui o jogo.**
 
-Feita e testada na compilação **6291077** da Steam, em 28/12/2026 (o jogo não mostra número de versão na tela).
+Feita e testada na compilação **6291077** da Steam, em 01/01/2027 (o jogo não mostra número de versão na tela).
 
 ## 💾 Instalação
 
@@ -127,7 +127,7 @@ história e o jeito de falar de cada personagem, e testado no jogo. Se achar uma
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Square Enix ou qualquer outra empresa envolvida no jogo. O projeto não é oficial,
   nem aprovado ou apoiado por elas.
 - *Dragon Quest XI S: Echoes of an Elusive Age — Definitive Edition* e todos os nomes, marcas e personagens pertencem
